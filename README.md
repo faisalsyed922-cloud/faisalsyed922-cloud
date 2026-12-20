@@ -1,29 +1,33 @@
-## Hi, I'm Faisal Syed 👋
+# Hi, I'm Faisal Syed
 
-I'm a Mathematics and Religious Studies major at Kenyon College with a strong interest in
-quantitative finance, data-driven decision making, and financial markets. My work sits at
-the intersection of rigorous mathematical reasoning, programming, and applied financial analysis.
+I'm a mathematics student at Kenyon College (B.A. expected May 2027, minor in Religious Studies), interested in quantitative finance, markets and AI evaluation.
 
-### Academic Background:
-- **B.A. Mathematics** (discrete/combinatorial focus)
-- **B.A. Religious Studies** (theory, ethics, interpretation, political thought)
-- Coursework spanning statistics, combinatorics, number theory, probability, algorithms, differential eqns.
+[Website](https://faisalsyed922-cloud.github.io) · [LinkedIn](https://www.linkedin.com/in/faisal-syedd) · faisalsyed922@gmail.com
 
-### Technical Skills
-- **Languages:** Python, R, Java, C++, SQL  
+## Featured work
 
-### Professional Interests
-- Quantitative finance and trading
-- Financial data science
-- Risk analysis and modeling
-- Markets, macroeconomic signals, and policy interpretation
+**[Does Blind Resampling Still Match Self-Repair for a Stronger Model?](https://github.com/faisalsyed922-cloud/iphs400-mp3-research)** (Dec 2026)
+I tested whether an AI model fixes failed code better by seeing its errors or by starting over, using 378 coding tasks and 734 model calls. On the 65 tasks it failed at first, self-repair solved 34 and resampling solved 8, which refuted my hypothesis. Most of the gap came from extra test information that only self-repair received, so the result is narrower than it looks. Built with AI coding agents under my direction.
+[Paper](https://github.com/faisalsyed922-cloud/iphs400-mp3-research/blob/HEAD/paper/main.pdf) · [Report](https://github.com/faisalsyed922-cloud/iphs400-mp3-research/blob/HEAD/REPORT.md) · [Code](https://github.com/faisalsyed922-cloud/iphs400-mp3-research/tree/HEAD/experiments/selfrepair_b)
 
-### Interests/Extracurriculars
-- Lifelong Notre Dame  and Manchester United fan
-- Avid Fantasy Premier League player, top 1000 in the world in 2024
-- President of the Chi Chapter of Delta Tau Delta, Rah Delt
+**Crisis Signals and Oil Trading: AI Agent Market Simulation** (Dec 2026, repository private for now)
+AI agents trade oil futures through five crisis scenarios based on real events, over 60 matches with pre-set predictions and 95% bootstrap intervals. A benchmark I added showed that simply buying beat two of the three trader setups, which suggests the payoffs rewarded long positions over signal-reading. Built with Claude Code under my direction.
 
-📫 **Contact: syed1@kenyon.edu / faisalsyed922@gmail.com 
-🔗 **LinkedIn:** https://www.linkedin.com/in/faisal-syedd/
+**[Web CMS](https://github.com/faisalsyed922-cloud/iphs400-mp2-cms)** (Oct 2026)
+A small Python content management system with user roles, drafts, login rate limiting and static publishing to GitHub Pages. Built from a course starter with AI coding agents.
 
+## Papers and course projects
 
+| Project | Topic |
+|---|---|
+| [Continuous Portfolio Rebalancing as a System of ODEs](math-finance-projects/Continuous%20Portfolio%20Rebalancing%20as%20a%20System%20of%20ODEs.pdf) | Differential equations, finance |
+| [Möbius Inversion](math-finance-projects/Mobius%20Inversion.pdf) | Number theory, combinatorics |
+| [Network Analysis of *Julius Caesar*](AI%20projects/Network%20Analysis%20Report%20of%20Shakespeare%27s%20Julius%20Caesar.pdf) | Network analysis |
+| [Sentiment Analysis of Plato's *Republic*](AI%20projects/Sentiment%20Analysis%20of%20Plato%27s%20Republic.pdf) | Natural language processing |
+| [The Arithmetic of Obsolescence: Glossary](https://faisalsyed922-cloud.github.io/arithmetic-of-obsolescence-glossary/) | Economics of AI, for general readers |
+
+## Skills
+
+- **Programming:** Python (pandas, NumPy, SciPy, Matplotlib), R, Java, MATLAB
+- **Tools:** Excel, Power BI, Git
+- **Languages:** Urdu (fluent); Hindi, Arabic, Latin and Persian (strong knowledge); Hebrew (learning)
